@@ -49,15 +49,15 @@ create table subjects (
  -- c2
  delimiter //
  create procedure addstudent (
-	in student_id varchar(5),
-    in full_name varchar(50),
-    in total_debt decimal(10,2)
+	in s_student_id varchar(5),
+    in s_full_name varchar(50),
+    in s_total_debt decimal(10,2)
  )
  begin
  
 	start transaction;
 	insert into students
-    values(student_id,full_name,total_debt)
+    values(s_student_id,s_full_name,s_total_debt)
     commit
     
  end $$
